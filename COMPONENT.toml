@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-tail"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "tail(1)-compatible file tail printer"
+upstream = []
+
+[contract]
+provides = ["tail"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
