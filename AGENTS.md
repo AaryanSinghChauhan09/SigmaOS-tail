@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - tail(1)-compatible file tail printer
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tail-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
