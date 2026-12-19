@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tail-maintenance
-description: Maintain SigmaOS-tail (system): tail(1)-compatible file tail printer
+description: "Maintain SigmaOS-tail (system): tail(1)-compatible file tail printer"
 ---
 
 # SigmaOS-tail Maintenance & Parity Skill
