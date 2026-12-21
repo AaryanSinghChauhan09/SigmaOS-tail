@@ -4,7 +4,7 @@ tail(1)-compatible file tail printer
 
 ## Overview
 
-`SigmaOS-tail` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tail` — tail(1)-compatible file tail printer. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
