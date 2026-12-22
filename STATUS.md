@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tail
+- Provides:  `tail`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
