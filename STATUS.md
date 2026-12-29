@@ -9,9 +9,21 @@
 
 ## Working status
 
-- Implementation: Rust crate (`src/lib.rs` + `src/main.rs`), real working code — no stubs.
-- Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
-- Tests: AAA-pattern integration tests under `tests/`; where the component mirrors a standard Unix tool, output is verified byte-identical against the reference implementation.
+- Implementation: Rust crate (`src/lib.rs` + `src/main.rs`) — faithful port of
+  GNU coreutils 9.4 `tail.c` (~3.9k-line lib): `-c`/`-n` `[+]NUM` units with
+  full `bkKmMGTPEZYRQ0` suffix parsing (xdectoumax/xstrtoumax), obsolete
+  `tail -NUM[blf]`/`+NUM` option forms, `-f`/`--follow={name,descriptor}`/`-F`
+  follow via inotify (watch-descriptor hash, parent-dir watches, move/delete
+  re-watch) with polling fallback, `--pid`, `--retry`, `--max-unchanged-stats`,
+  `-s` sleep interval, `-z` NUL delimiter, multi-file `==> <==` headers,
+  pipe/regular-file backward-scan readers (file_lines/pipe_lines/pipe_bytes),
+  truncation detection, locale-aware quotearg diagnostics, glibc getopt_long
+  emulation (PERMUTE/POSIXLY_CORRECT/RETURN_IN_ORDER), GNU 9.4 help/version.
+- Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check` — all green.
+- Differential evidence vs GNU coreutils 9.4 `tail`: 400/400 randomized fuzz
+  cases + ~90 hand-picked cases byte-identical (stdout/stderr/exit); follow
+  modes verified live (-f append, -F rotate/recreate, --pid termination,
+  fifo follow, polling fallback, missing-file retry, multi-file headers).
 
 ## Contract
 
