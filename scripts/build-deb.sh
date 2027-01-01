@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: tail(1)-compatible file tail printer
- tail(1)-compatible file tail printer
+ SigmaOS component: tail(1)-compatible file tail printer
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
