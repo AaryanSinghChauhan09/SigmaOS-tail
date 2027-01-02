@@ -1,6 +1,7 @@
 ## SigmaOS-tail
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tail — Development Plan
 - [tail_Wiki](tail_Wiki.md) — SigmaOS-tail Component Wiki
 
 ## Fleet
